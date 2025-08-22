@@ -1,0 +1,18 @@
+# Normalize line endings
+* text=auto eol=lf
+
+# Treat images as binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+
+# Lock JSON & JS for linguist detection
+*.js linguist-language=JavaScript
+*.jsx linguist-language=JavaScript
+
+# Exclude build output from language stats
+/dist/* linguist-vendored
+
+# Ensure bash scripts (if added) keep LF
+*.sh text eol=lf
